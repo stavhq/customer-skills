@@ -80,7 +80,8 @@ the FIRST rule that removed it (`endpoint:runs_in`, `capability:tool_calling`,
 
 ### 4. Depth, on request
 
-`public_model_scorecard` for one model's full benchmark card,
+`public_model_scores_get` with `part: "scorecard"` for one model's full
+benchmark card,
 `public_models_compare` for two or more side by side, `models_get` for
 every endpoint fact. The first two are public catalogue reads — no
 sign-in, no MCP switch. `models_get` gives compact endpoint rows by
