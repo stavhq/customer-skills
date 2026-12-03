@@ -89,6 +89,11 @@ Change only what you listed in step 1:
   environment, model slug from step 4.
 - Anthropic SDK: `base_url="https://api.stav.ai"` (the SDK adds `/v1`),
   same key, same model slug.
+- An app with only a model box, and a rule stricter than the workspace
+  policy: put the rule in the model name, `auto:eu`, `auto:eea` or `auto:L3`
+  (also `creator/model:eu`). One rule per name. A level does not check the
+  country. In code, prefer the `provider` object in the body, which takes
+  both: `{"runs_in": "eu", "min_sovereignty_level": "L3"}`.
 - Keep timeouts, retries and streaming as they were.
 
 Show the diff. Run the app's tests if it has them. Tell the person the

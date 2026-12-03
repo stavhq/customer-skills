@@ -39,6 +39,14 @@ make the rule stricter for its own traffic; it can never loosen it.
 `part: "workspace_keys"` reads the blocked providers and lists every
 provider (`providers`: id, slug, name) to pick from.
 
+The workspace policy holds for every request. One request can also be
+stricter, with no change to the policy: `auto:eu`, `auto:eea` or `auto:L3`
+as the model name (also `@workspace/router:eu` and `creator/model:eu`), the
+`X-Stav-Runs-In` and `X-Stav-Min-Sovereignty-Level` headers, or the
+`provider` object in the body. Offer that when the person wants the rule for
+one app only. A name takes one rule, and a level is a grade, not a place:
+`auto:L3` does not check the country.
+
 ## The flow
 
 ### 1. Read
