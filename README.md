@@ -4,7 +4,7 @@ Skills for building on Stav AI, the EU-sovereign inference platform.
 
 > **Generated — do not edit here.** The source is `skills/customer/` in
 > `stavhq/stav-code`. Change a skill with a pull request there; CI publishes
-> it here on merge. Version 1.0.28 (stav-code f9dd2e515).
+> it here on merge. Version 1.0.32 (stav-code 17ac75cf0).
 
 ## Install
 

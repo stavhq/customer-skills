@@ -26,7 +26,8 @@ the one the agent asks for.
 1. **One open recording per person per workspace.** A recording uses the
    person's capture window, and there is only one. Stop the open one first.
 2. **Only the person's own API key** (a user key) in this workspace. Not a
-   workspace key, not the hidden Playground or MCP key, not an expired key.
+   workspace key, not the short-lived key Stav makes for a Playground or MCP
+   sign-in, not an expired key.
    A Sovereign Data Agent's key is always refused.
 3. **A recording stops by itself at `ends_at`.** `hours` is 1–24, default 8.
    Say when it will stop.
@@ -96,10 +97,11 @@ not on Stav on that key.
 
 **Offer to launch an agent on Stav.** The Stav CLI (`@stav-ai/cli`, command
 `stav`) starts a coding agent pointed at Stav, with a key made for that app.
-It writes no settings file. `stav apps` lists what it can start: Claude Code
-(`claude`), Codex (`codex`), the GitHub Copilot CLI (`copilot`), Kilo Code
-(`kilo`), and more. Offer the same kind of agent the person uses now; ask if
-you cannot tell.
+It writes no settings file. To see what it can start, call
+`public_apps_list`: the apps with `cli_available: true` start with
+`stav launch <slug>`. If that tool answers 404 or gives no
+`cli_available`, `stav apps` in a terminal lists them. Offer the same kind
+of agent the person uses now; ask if you cannot tell.
 
 1. **How the CLI picks its key.** It reuses the key it saved on this
    computer for that workspace and app. If none is saved here, or the saved
@@ -418,7 +420,7 @@ runs as "Run A" and "Run B", the sides the scorecard shows.
 | 404 `session_recording_not_found` | No recording of theirs has that id (another person's recording is never shown). |
 | 409 `session_recording_open` | They already have an open recording. Stop it first. |
 | 409 `capture_window_open` | Their own capture window is open (Govern → Prompt capture → Me). Close it first, or wait until it ends. |
-| 404 "API key not found." | That key is not one of their own active personal keys in this workspace (a workspace key, the hidden Playground or MCP key, an expired key or another member's key). Ask which personal key the agent uses (`userkeys_list`). |
+| 404 "API key not found." | That key is not one of their own active personal keys in this workspace (a workspace key, the short-lived key Stav makes for a Playground or MCP sign-in, an expired key or another member's key). Ask which personal key the agent uses (`userkeys_list`). |
 | 409 `api_key_ambiguous` | Two of their keys have that name. Ask for the key id. |
 | 409 `session_recording_not_stopped` | Stop the recording before a rerun of it, before reading its prompts, or before comparing it. |
 | 422 `session_comparison_same_recording` | Compare two different recordings. |
