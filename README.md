@@ -4,7 +4,7 @@ Skills for building on Stav AI, the EU-sovereign inference platform.
 
 > **Generated — do not edit here.** The source is `skills/customer/` in
 > `stavhq/stav-code`. Change a skill with a pull request there; CI publishes
-> it here on merge. Version 1.0.24 (stav-code a943f595b).
+> it here on merge. Version 1.0.25 (stav-code ad3e6f411).
 
 ## Install
 
@@ -50,4 +50,5 @@ https://stav.ai/docs/getting-started/agent-setup into your agent.
 - `cost-review`
 - `find-a-model`
 - `move-to-stav`
+- `session-recording`
 - `set-policy`
