@@ -1,0 +1,7 @@
+{
+  "name": "stav-customer-skills",
+  "version": "1.0.27",
+  "private": true,
+  "description": "Skills for building on Stav AI, the EU-sovereign inference platform.",
+  "pi": { "skills": ["./plugins/stav/skills"] }
+}

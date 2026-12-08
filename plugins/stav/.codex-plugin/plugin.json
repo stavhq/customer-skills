@@ -14,16 +14,11 @@
     "longDescription": "Run your models in Europe from your agent. Find a model that fits a task and a policy, move an app onto Stav, set where requests may run, and see where your money goes.",
     "developerName": "Stav AI",
     "category": "Developer Tools",
-    "capabilities": ["Find a model", "Move an app to Stav", "Set the workspace policy", "Review cost"],
+    "capabilities": ["Review cost", "Find a model", "Move an app to Stav", "Set the workspace policy"],
     "websiteURL": "https://stav.ai",
     "privacyPolicyURL": "https://stav.ai/legal/privacy",
     "termsOfServiceURL": "https://stav.ai/legal/terms",
-    "defaultPrompt": [
-      "Find me a model that runs in the EU for answering support email.",
-      "Move this app's OpenAI calls onto Stav.",
-      "Make sure my workspace only uses providers in the EEA with zero data retention.",
-      "Where did my Stav credits go this month, and what could be cheaper?"
-    ],
+    "defaultPrompt": ["Where did my Stav credits go this month, and what could be cheaper?", "Find me a model that runs in the EU for answering support email.", "Move this app's OpenAI calls onto Stav."],
     "composerIcon": "./assets/icon.png",
     "logo": "./assets/icon.png"
   }
