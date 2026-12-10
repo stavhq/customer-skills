@@ -4,7 +4,7 @@ Skills for building on Stav AI, the EU-sovereign AI gateway.
 
 > **Generated — do not edit here.** The source is `skills/customer/` in
 > `stavhq/stav-code`. Change a skill with a pull request there; CI publishes
-> it here on merge. Version 1.0.40 (stav-code 1fc2a0cff).
+> it here on merge. Version 1.0.41 (stav-code 9dd2440bd).
 
 ## Install
 

@@ -1,6 +1,6 @@
 {
   "name": "stav",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "description": "Skills for building on Stav AI, the EU-sovereign AI gateway.",
   "author": { "name": "Stav AI", "url": "https://stav.ai" },
   "homepage": "https://stav.ai/docs/getting-started/agent-setup",
@@ -17,6 +17,7 @@
     "category": "Developer Tools",
     "capabilities": ["Review cost", "Find a model", "Move an app to Stav", "Set the workspace policy"],
     "websiteURL": "https://stav.ai",
+    "supportURL": "https://stav.ai/contact",
     "privacyPolicyURL": "https://stav.ai/legal/privacy",
     "termsOfServiceURL": "https://stav.ai/legal/terms",
     "defaultPrompt": ["Where did my Stav credits go this month, and what could be cheaper?", "Find me a model that runs in the EU for answering support email.", "Move this app's OpenAI calls onto Stav."],

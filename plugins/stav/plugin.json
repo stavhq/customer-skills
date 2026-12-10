@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "stav",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "description": "Skills for building on Stav AI, the EU-sovereign AI gateway.",
   "author": { "name": "Stav AI", "url": "https://stav.ai" },
   "homepage": "https://stav.ai/docs/getting-started/agent-setup",
