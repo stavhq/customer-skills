@@ -1,12 +1,12 @@
 {
   "name": "customer-skills",
   "owner": { "name": "Stav AI", "url": "https://stav.ai" },
-  "description": "Skills for building on Stav AI, the EU-sovereign inference platform.",
+  "description": "Skills for building on Stav AI, the EU-sovereign AI gateway.",
   "plugins": [
     {
       "name": "stav",
       "source": "./plugins/stav",
-      "description": "Skills for building on Stav AI, the EU-sovereign inference platform.",
+      "description": "Skills for building on Stav AI, the EU-sovereign AI gateway.",
       "category": "Developer Tools"
     }
   ]

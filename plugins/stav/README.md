@@ -1,6 +1,6 @@
 # Stav
 
-Skills for building on Stav AI, the EU-sovereign inference platform.
+Skills for building on Stav AI, the EU-sovereign AI gateway.
 
 This plugin gives your agent two things:
 
