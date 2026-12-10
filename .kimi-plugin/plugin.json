@@ -1,6 +1,6 @@
 {
   "name": "stav",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "description": "Skills for building on Stav AI, the EU-sovereign AI gateway.",
   "author": { "name": "Stav AI" },
   "homepage": "https://stav.ai/docs/getting-started/agent-setup",
