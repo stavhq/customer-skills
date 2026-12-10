@@ -1,6 +1,6 @@
 {
   "name": "stav-customer-skills",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "private": true,
   "license": "Apache-2.0",
   "description": "Skills for building on Stav AI, the EU-sovereign AI gateway.",

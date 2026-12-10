@@ -1,6 +1,6 @@
 {
   "name": "stav",
-  "version": "1.0.38",
+  "version": "1.0.39",
   "description": "Skills for building on Stav AI, the EU-sovereign AI gateway.",
   "author": { "name": "Stav AI" },
   "homepage": "https://stav.ai/docs/getting-started/agent-setup",
@@ -8,6 +8,6 @@
   "keywords": ["inference", "llm", "gateway", "eu", "sovereignty", "gdpr", "model-routing"],
   "skills": "./plugins/stav/skills",
   "mcpServers": {
-    "stav": { "transport": "http", "url": "https://stav.ai/mcp", "auth": "oauth" }
+    "stav": { "transport": "http", "url": "https://stav.ai/mcp" }
   }
 }
